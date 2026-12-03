@@ -1,10 +1,7 @@
-/.bundle/
-/config/master.key
-/config/credentials/*.key
+node_modules/
+dist/
+test-results/
+playwright-report/
 /.env
 /.env.*
-/log/*
-!/log/.keep
-/tmp/*
-!/tmp/.keep
 .DS_Store
