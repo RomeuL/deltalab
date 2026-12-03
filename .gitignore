@@ -1,0 +1,10 @@
+/.bundle/
+/config/master.key
+/config/credentials/*.key
+/.env
+/.env.*
+/log/*
+!/log/.keep
+/tmp/*
+!/tmp/.keep
+.DS_Store
