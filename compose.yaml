@@ -1,0 +1,6 @@
+services:
+  deltalab:
+    build: .
+    ports:
+      - "${DELTALAB_BIND:-0.0.0.0}:${DELTALAB_PORT:-8080}:8080"
+    restart: unless-stopped

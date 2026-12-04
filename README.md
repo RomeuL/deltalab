@@ -27,6 +27,12 @@ npm run build      # gera dist/
 npm run preview    # serve dist/ localmente
 ```
 
+## Deploy com Docker Compose
+
+Na raiz do projeto, execute `docker compose up -d --build`. O build usa Node.js 22 e o contêiner final serve os arquivos estáticos com Nginx. A aplicação fica disponível em `http://localhost:8080` na máquina do deploy.
+
+Use `DELTALAB_PORT` para mudar a porta publicada. Por padrão, ela fica disponível em todas as interfaces IPv4. Defina `DELTALAB_BIND=127.0.0.1` para aceitar conexões apenas da própria máquina. `docker compose ps` mostra o estado do contêiner e `docker compose down` encerra o serviço.
+
 ## Testes e qualidade
 
 ```sh
